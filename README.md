@@ -7,6 +7,9 @@ Current Features:
 -NO Particles: ZERO particles (except rain, deal with it, it's kino)  
 -Local time control: set time, (optionally) doesn't change  
 -FOV control: up to 150  
+-FPS tracker  
+-No Dynamic FOV/Bobbing  
+
   
 NEWEST UPDATES:
 -Chromium Picture in Picture: Automatically hooks picture in picture windows into Minecraft for seamless brainrot  
