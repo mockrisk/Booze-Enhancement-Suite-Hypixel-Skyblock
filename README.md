@@ -9,10 +9,11 @@ Current Features:
 -FOV control: up to 150  
 -FPS tracker  
 -No Dynamic FOV/Bobbing  
-
+-Chromium Picture in Picture: Automatically hooks picture in picture windows into Minecraft for seamless brainrot  
+-Vanessa Mode: Activates Vanessa Mode (customization coming soon)   
   
 NEWEST UPDATES:
--Chromium Picture in Picture: Automatically hooks picture in picture windows into Minecraft for seamless brainrot  
--Vanessa Mode: Activates Vanessa Mode (customization coming soon)  
+--didi sus mode  
+--MLG Diana Burrows  
   
 if anyone knows a commonly accepted method of providing a security scan for the mod please contact me 
